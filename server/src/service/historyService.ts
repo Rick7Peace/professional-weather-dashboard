@@ -1,3 +1,5 @@
+import fs from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
 // TODO: Define a City class with name and id properties
 
 // TODO: Complete the HistoryService class
