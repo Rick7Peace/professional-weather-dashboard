@@ -1,18 +1,18 @@
 import fs from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 
-// TODO: Define a City class with name and id properties
+// Represents one City and saved in db/db.json, used by professional-weather-dashboard interface.
 class City {
   name: string;
   id: string;
 
-  constructor (name: string, id: string) {
+  constructor(name: string, id: string) {
     this.name = name;
     this.id = id;
   }
 }
 
-// TODO: Complete the HistoryService class
+  // TODO: Complete the HistoryService class
 class HistoryService {
   // TODO: Define a read method that reads from the searchHistory.json file
   // private async read() {}
